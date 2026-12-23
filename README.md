@@ -6,12 +6,13 @@ Focused on **Data Analytics, UI/UX Design & Agile Project Leadership**
 
 ---
 
-### 🛠 Tech Stack & Current Focus
+### Tech Stack & Current Focus
 
 ![Java](https://shields.io)
 ![Python](https://shields.io)
 ![SQL](https://shields.io)
 ![React](https://shields.io)
+
 
 ---
 
